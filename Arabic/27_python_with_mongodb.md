@@ -119,6 +119,7 @@ pip install pymongo dnspython
 # let's import the flask
 from flask import Flask, render_template
 import os # importing operating system module
+import pymongo
 MONGODB_URI = 'mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority'
 client = pymongo.MongoClient(MONGODB_URI)
 print(client.list_database_names())
@@ -153,6 +154,7 @@ db = client['name_of_database']
 # let's import the flask
 from flask import Flask, render_template
 import os # importing operating system module
+import pymongo
 MONGODB_URI = 'mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority'
 client = pymongo.MongoClient(MONGODB_URI)
 # Creating database
@@ -192,6 +194,7 @@ if __name__ == '__main__':
 # let's import the flask
 from flask import Flask, render_template
 import os # importing operating system module
+import pymongo
 MONGODB_URI = 'mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority'
 client = pymongo.MongoClient(MONGODB_URI)
 
@@ -223,6 +226,7 @@ if __name__ == '__main__':
 # let's import the flask
 from flask import Flask, render_template
 import os # importing operating system module
+import pymongo
 MONGODB_URI = 'mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority'
 client = pymongo.MongoClient(MONGODB_URI)
 db = client['thirty_days_of_python'] # accessing the database
@@ -250,6 +254,7 @@ if __name__ == '__main__':
 # let's import the flask
 from flask import Flask, render_template
 import os # importing operating system module
+import pymongo
 from bson.objectid import ObjectId # id object
 MONGODB_URI = 'mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority'
 client = pymongo.MongoClient(MONGODB_URI)
@@ -277,6 +282,7 @@ if __name__ == '__main__':
 # let's import the flask
 from flask import Flask, render_template
 import os # importing operating system module
+import pymongo
 
 MONGODB_URI = 'mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority'
 client = pymongo.MongoClient(MONGODB_URI)
@@ -306,6 +312,7 @@ if __name__ == '__main__':
 # let's import the flask
 from flask import Flask, render_template
 import os # importing operating system module
+import pymongo
 
 MONGODB_URI = 'mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority'
 client = pymongo.MongoClient(MONGODB_URI)
@@ -337,6 +344,7 @@ if __name__ == '__main__':
 # let's import the flask
 from flask import Flask, render_template
 import os # importing operating system module
+import pymongo
 
 MONGODB_URI = 'mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority'
 client = pymongo.MongoClient(MONGODB_URI)
