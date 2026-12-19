@@ -151,7 +151,7 @@ def uppercase_decorator(function):
 @uppercase_decorator
 def greeting():
     return 'Welcome to Python'
-print(greeting())   # ['WELCOME', 'TO', 'PYTHON']
+print(greeting())   # WELCOME TO PYTHON
 ```
 
 ### اعمال چند Decorator به یک تابع
