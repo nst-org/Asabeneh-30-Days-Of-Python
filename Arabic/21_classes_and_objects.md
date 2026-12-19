@@ -88,7 +88,7 @@ print(Person)
 ```
 
 ```sh
-<__main__.Person object at 0x10804e510>
+<class '__main__.Person'>
 ```
 
 ### إنشاء كائن
