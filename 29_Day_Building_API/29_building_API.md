@@ -298,7 +298,6 @@ def create_student ():
     }
     db.students.insert_one(student)
     return ;
-def update_student (id):
 if __name__ == '__main__':
     # for deployment
     # to make it work for both production and development
