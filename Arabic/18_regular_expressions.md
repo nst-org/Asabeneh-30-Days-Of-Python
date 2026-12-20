@@ -393,7 +393,7 @@ print(matches)  # ['6,', '2019', '8', '2021']
 1. ما هي الكلمة الأكثر تكرارًا في الفقرة التالية؟
 
 ```py
-    paragraph = 'I love teaching. If you do not love teaching what else can you love. I love Python if you do not love something which can give you all the capabilities to develop an application what else can you love.
+    paragraph = 'I love teaching. If you do not love teaching what else can you love. I love Python if you do not love something which can give you all the capabilities to develop an application what else can you love.'
 ```
 
 ```sh
