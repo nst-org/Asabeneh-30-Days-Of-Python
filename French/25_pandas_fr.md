@@ -617,6 +617,23 @@ print(df.describe())  # describe peut aussi donner des informations statistiques
 
 De la même manière que describe(), la méthode info() donne aussi des informations sur l'ensemble de données.
 
+```python
+df.info()
+```
+
+```sh
+<class 'pandas.DataFrame'>
+RangeIndex: 10000 entries, 0 to 9999
+Data columns (total 3 columns):
+ #   Column  Non-Null Count  Dtype  
+---  ------  --------------  -----  
+ 0   Gender  10000 non-null  str    
+ 1   Height  10000 non-null  float64
+ 2   Weight  10000 non-null  float64
+dtypes: float64(2), str(1)
+memory usage: 234.5 KB
+```
+
 ## Modifier un DataFrame
 
 Modifier un DataFrame :
