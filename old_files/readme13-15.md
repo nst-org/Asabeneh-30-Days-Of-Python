@@ -95,6 +95,22 @@ print(numbers)                             # [(0, 0), (1, 1), (2, 4), (3, 9), (4
 
 ```
 
+A list comprehension can replace a traditional for loop that builds a list using append().
+
+```py
+# Using a traditional for loop
+loop_squares = []
+for i in range(5):
+    loop_squares.append(i * i)
+print(loop_squares)  # [0, 1, 4, 9, 16]
+
+# Using list comprehension
+comprehension_squares = [i * i for i in range(5)]
+print(comprehension_squares)  # [0, 1, 4, 9, 16]
+```
+
+Both approaches produce the same list, but list comprehension expresses the operation in a single line.
+
 **Example:2**
 List compression can be combined with if expression
 
