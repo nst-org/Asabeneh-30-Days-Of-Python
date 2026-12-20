@@ -40,7 +40,7 @@ O navegador só pode lidar com requisições GET. Portanto, precisamos ter uma f
 
 Exemplos de API
 
-- API de países: https://restcountries.eu/rest/v2/all
+- API de países: https://restcountries.com/v3.1/all?fields=name,capital,region,population,flags
 - API de raças de gatos: https://api.thecatapi.com/v1/breeds
 
 O [Postman](https://www.getpostman.com/) é uma ferramenta muito popular quando se trata de desenvolvimento de API. Então, se você quiser fazer esta seção, precisa [baixar o postman](https://www.getpostman.com/). Uma alternativa ao Postman é o [Insomnia](https://insomnia.rest/download).
